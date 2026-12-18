@@ -1,13 +1,124 @@
-<!DOCTYPE HTML>
-<html lang="en" style="min-height:100%;">
-<meta http-equiv="refresh" content="0; URL=https://sayanghosh.notion.site/home-52438b58bc4b4f42877a7deb6b88b22e"> <!-- edit this line -->
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Researcher</title>
+  <meta name="description" content="Personal academic website of Your Name.">
+  <link rel="stylesheet" href="style.css">
 </head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <img class="portrait" src="assets/profile-placeholder.svg" alt="Profile photo placeholder">
+      <h1>Sayan Ghosh</h1>
+      <p class="role">Alexander von-Humboltd Postdoctoral Fellow</p>
+      <p class="affiliation">Department · University / Research Institute</p>
+      <div class="social">
+        <a href="mailto:your.email@example.com">Email</a>
+        <a href="#" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="#" target="_blank" rel="noopener">ORCID</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <nav class="side-nav" aria-label="Page navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#news">News</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="sidebar-note">Based in City, Country</p>
+    </aside>
 
-<body style="background:black;">
-    <h1>Loading...</h1>
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>Hello! I am <strong>Your Name</strong>, a researcher working on <strong>your research topic</strong>. I am currently based at <a href="#">Your Institution</a>, where I investigate [briefly describe your research and its broader significance].</p>
+        <p>My research interests include [topic one], [topic two], and [topic three]. I am interested in understanding fundamental mechanisms and developing approaches that can help advance [your field/application].</p>
+        <p><a href="assets/cv.pdf" class="inline-link">Download my CV (PDF)</a></p>
+      </section>
+
+      <section id="research">
+        <h2>Research Interests</h2>
+        <ul class="interest-list">
+          <li>Research topic / field one</li>
+          <li>Research topic / field two</li>
+          <li>Research topic / field three</li>
+          <li>Research methods / techniques</li>
+        </ul>
+        <h3>Current Research</h3>
+        <p>Describe your current project in a few sentences. Highlight the question you are addressing, the methods you use, and why the work matters.</p>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <p class="section-note">Selected publications · <a href="#" target="_blank" rel="noopener">Full publication list</a></p>
+        <div class="publication">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <p class="pub-title">Title of your paper goes here</p>
+            <p class="authors">Your Name, Co-author Name, and Co-author Name</p>
+            <p class="venue"><em>Journal Name</em>, 12, 12345 (2026).</p>
+            <div class="pub-links">
+              <a href="#">PDF</a><a href="#">DOI</a><a href="#">Supporting Information</a>
+            </div>
+            <details><summary>Abstract</summary><p>Replace this text with a concise abstract describing the research question, approach, key result, and significance.</p></details>
+          </div>
+        </div>
+        <div class="publication">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <p class="pub-title">Another example publication title</p>
+            <p class="authors">Co-author Name, <strong>Your Name</strong>, and Co-author Name</p>
+            <p class="venue"><em>Journal Name</em>, 10, 6789 (2025).</p>
+            <div class="pub-links">
+              <a href="#">PDF</a><a href="#">DOI</a><a href="#">Code</a>
+            </div>
+            <details><summary>Abstract</summary><p>Replace with the abstract of this publication. You can remove this section if you do not need it.</p></details>
+          </div>
+        </div>
+        <div class="publication">
+          <div class="pub-year">2024</div>
+          <div class="pub-content">
+            <p class="pub-title">A third sample publication</p>
+            <p class="authors"><strong>Your Name</strong>, and Co-author Name</p>
+            <p class="venue"><em>Journal Name</em>, 8, 4567 (2024).</p>
+            <div class="pub-links"><a href="#">PDF</a><a href="#">DOI</a></div>
+          </div>
+        </div>
+        <!-- Duplicate a .publication block to add more publications -->
+      </section>
+
+      <section id="news">
+        <h2>News</h2>
+        <ul class="news-list">
+          <li><span class="news-date">Nov 2026</span> — Add your latest research, award, conference, or professional update here.</li>
+          <li><span class="news-date">Sep 2026</span> — Another update. Keep this list short and relevant.</li>
+          <li><span class="news-date">Jun 2026</span> — A paper, talk, collaboration, or milestone to share.</li>
+        </ul>
+      </section>
+
+      <section id="cv">
+        <h2>Curriculum Vitae</h2>
+        <p>For a detailed overview of my academic background, research experience, publications, and skills, please see my <a href="assets/cv.pdf">CV (PDF)</a>.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p>Address: Department, Institution, City, Country</p>
+      </section>
+
+      <footer>
+        <p>© <span id="year"></span> Your Name · Built with simple HTML and CSS.</p>
+      </footer>
+    </main>
+  </div>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
-
 </html>
+
